@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CellPatterns.App/CellPatterns.App.csproj" />
+    <Project Path="src/CellPatterns.Core/CellPatterns.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CellPatterns.Tests/CellPatterns.Tests.csproj" />
+  </Folder>
+</Solution>
